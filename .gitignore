@@ -1,0 +1,16 @@
+# 项目简报（内部文件，含原模板公司信息，不随站点发布）
+SPEC.txt
+tihuan.txt
+
+# 本地构建与验收中间产物
+_export.html
+_shots/
+_build/
+audit_site.mjs
+preview-server.mjs
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
